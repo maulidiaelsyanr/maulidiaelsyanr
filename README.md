@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Maulida 👋
 
-<!--
-**maulidiaelsyanr/maulidiaelsyanr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Informatics Engineering student at **Universitas PGRI Ronggolawe Tuban**
+💻 Interested in networking, data analysis, and web/mobile development
 
-Here are some ideas to get you started:
+## 🚀 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description |
+|---|---|
+| [cinebook](https://github.com/maulidiaelsyanr/cinebook) | Cinema ticket booking database & API (team project) |
+| [laravel-project](https://github.com/maulidiaelsyanr/laravel-project) | Web application built with Laravel |
+
+## 🏅 Certificates
+
+| Course | Provider | Verify |
+|---|---|---|
+| The Bits and Bytes of Computer Networking | Google · Coursera | [✅ Verify](https://coursera.org/verify/TPV7KWGMF55G) |
+| (nama kursus) | Coursera | [✅ Verify](https://coursera.org/verify/66KG91XW7DDK) |
+| (nama kursus) | Coursera | [✅ Verify](https://coursera.org/verify/ZRUODQX4ZIAN) |
+| (nama kursus) | Coursera | [✅ Verify](https://coursera.org/verify/8S8TO2TV19ES) |
+| (nama kursus) | Coursera | [✅ Verify](https://coursera.org/verify/PL5KUYJN2653) |
+| (nama kursus) | Coursera | [✅ Verify](https://coursera.org/verify/YL54LC5BS8EG) |
